@@ -93,8 +93,7 @@ h3+p { margin-top:4px }
 .paper-meta { display:flex; align-items:baseline; flex-wrap:wrap; gap:2px 20px; margin-top:3px }
 .venue { color:#455b73; font-size:.888rem; font-weight:540; line-height:1.55 }
 .status { color:var(--muted); font-weight:430; white-space:nowrap }
-.metric { display:inline-block; margin-left:12px; color:var(--blue); font-size:.855rem; font-weight:545; white-space:nowrap }
-.metric:hover { text-decoration:underline }
+.metric { display:inline-block; margin-left:12px; color:var(--muted); font-size:.855rem; font-weight:545; white-space:nowrap }
 .status::before { content:"·"; margin-inline:8px }
 .actions { margin-left:auto; gap:20px; flex-wrap:wrap; color:var(--blue); font-size:.874rem; font-weight:555 }
 .actions a { min-height:31px }
