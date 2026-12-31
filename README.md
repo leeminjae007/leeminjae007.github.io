@@ -7,7 +7,7 @@ My academic homepage covers EEG foundation models and brain network analysis at 
 ## Updating the site
 
 - Edit `index.html` and `ko/index.html` together. Keep the section and paper IDs the same in both languages so readers can switch languages without losing their place.
-- Add new papers to the publications section. Use a unique article ID and matching `aria-controls` and summary IDs.
+- Add new papers to the publications section. Give each paper a unique article ID and link its title to the public record when available.
 - Replace `assets/Min-Jae-Lee-CV.pdf` when the public CV changes.
 - To preview, run `python -m http.server 8000 --bind 127.0.0.1` at the repository root. Open [the local preview](http://127.0.0.1:8000/).
 - GitHub Pages serves the root of `main` directly.

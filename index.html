@@ -18,9 +18,8 @@
   <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
   <link rel="preload" href="./assets/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./style.css?v=3">
-  <script src="./site.js" defer></script>
-  <noscript><style>.actions button{display:none}.note[hidden]{display:block}</style></noscript>
+  <link rel="stylesheet" href="./style.css?v=4">
+  <script src="./site.js?v=2" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Min Jae Lee","alternateName":["Minjae Lee","이민재"],"url":"https://leeminjae007.github.io/","image":"https://leeminjae007.github.io/assets/min-jae-lee.jpg","sameAs":["https://scholar.google.com/citations?user=YLG3oh4AAAAJ","https://github.com/leeminjae007","https://www.linkedin.com/in/min-jae-lee007/"],"affiliation":{"@type":"CollegeOrUniversity","name":"Kyung Hee University"},"knowsAbout":["EEG foundation models","Brain networks","Medical AI"]}
   </script>
@@ -64,9 +63,10 @@
     <section class="news" id="news">
       <div class="section-title"><h2>News</h2></div>
       <ul class="rows">
-        <li><span class="date">Dec 2026</span><div>Our paper <a href="https://openreview.net/forum?id=1nCeO53bQq">DualBrain</a> was accepted at <strong>ICLR 2027</strong>.</div></li>
-        <li><span class="date">Sep 2026</span><div>I completed a three-month research visit to the <a href="https://www.nyuolab.org/">Oermann Lab</a> at NYU Langone Health.</div></li>
-        <li><span class="date">Apr 2026</span><div>Our study on <a href="https://doi.org/10.3389/fnhum.2026.1777965">brain network resilience in VR</a> appeared in <em>Frontiers in Human Neuroscience</em>.</div></li>
+        <li><time class="date" datetime="2026-12">Dec 2026</time><div>Our paper <a href="https://openreview.net/forum?id=1nCeO53bQq">DualBrain</a> was accepted at <strong>ICLR 2027</strong>.</div></li>
+        <li><time class="date" datetime="2026-07">Jul 2026</time><div>I joined the <a href="https://www.nyuolab.org/">Oermann Lab</a> at NYU Langone Health in New York for a fully funded three-month research visit.</div></li>
+        <li><time class="date" datetime="2026-03-23">Mar 2026</time><div><em>Frontiers in Human Neuroscience</em> accepted our paper on <a href="https://doi.org/10.3389/fnhum.2026.1777965">brain network resilience during emotional experiences in VR</a>.</div></li>
+        <li><time class="date" datetime="2025-10-08">Oct 2025</time><div><em>Scientific Reports</em> accepted our paper on <a href="https://doi.org/10.1038/s41598-025-23573-z">emotion recognition using EEG connectivity in VR</a>.</div></li>
       </ul>
     </section>
     <section id="publications">
@@ -80,10 +80,8 @@
           <div class="actions">
             <a href="https://openreview.net/forum?id=1nCeO53bQq">Paper</a>
             <a href="https://github.com/leeminjae007/DualBrain">Code</a>
-            <button type="button" aria-expanded="false" aria-controls="note-dualbrain">Summary</button>
           </div>
         </div>
-        <p class="note" id="note-dualbrain" hidden>An EEG model can track each electrode over time or compare electrodes at each moment. DualBrain learns both views in parallel and adjusts their weights for each input. Its 6.33M-parameter encoder achieved 73.68% mean balanced accuracy across 11 datasets spanning seven tasks.</p>
       </article>
       <article class="paper" id="resilience">
         <h3 lang="en"><a href="https://doi.org/10.3389/fnhum.2026.1777965">Topological resilience of EEG-based functional networks during virtual reality-induced emotional states</a></h3>
@@ -92,10 +90,8 @@
           <div class="venue"><span><span lang="en">Frontiers in Human Neuroscience</span><span class="status">2026</span></span><a class="metric" href="https://www.frontiersin.org/about/impact" title="Frontiers in Human Neuroscience · 2025 Journal Impact Factor">IF 3.6 (2025)</a></div>
           <div class="actions">
             <a href="https://doi.org/10.3389/fnhum.2026.1777965">Paper</a>
-            <button type="button" aria-expanded="false" aria-controls="note-resilience">Summary</button>
           </div>
         </div>
-        <p class="note" id="note-resilience" hidden>We built functional networks from EEG recorded while participants watched VR videos. We then simulated the removal of highly connected nodes to see how well the networks stayed connected across positive, negative, and neutral emotional states.</p>
       </article>
       <article class="paper" id="connectivity">
         <h3 lang="en"><a href="https://doi.org/10.1038/s41598-025-23573-z">Graph-theoretical analysis of EEG-based functional connectivity during emotional experience in virtual reality for emotion recognition</a></h3>
@@ -105,10 +101,8 @@
           <div class="actions">
             <a href="https://doi.org/10.1038/s41598-025-23573-z">Paper</a>
             <a href="https://github.com/khu-aims/VR-EEG-code">Code</a>
-            <button type="button" aria-expanded="false" aria-controls="note-connectivity">Summary</button>
           </div>
         </div>
-        <p class="note" id="note-connectivity" hidden>We measured how EEG signals from different electrodes changed together while people experienced virtual environments. We tested whether graph measures of these connections could distinguish positive and negative emotions.</p>
       </article>
       <article class="paper" id="questionnaire">
         <h3 lang="en"><a href="https://doi.org/10.1109/ICCE-Asia67487.2025.11263542">EEG-Informed Adaptive User Experience Questionnaire Generation with Multi-Agent Large Language Models</a></h3>
@@ -118,21 +112,15 @@
           <div class="actions">
             <a href="https://doi.org/10.1109/ICCE-Asia67487.2025.11263542">Paper</a>
             <a href="https://github.com/dusdnKR/dusdnKR/blob/main/poster/%5BICCE-Asia%202025%5D%20EEG-Informed%20Adaptive%20User%20Experience%20Questionnaire%20Generation%20with%20Multi-Agent%20Large%20Language%20Models.pdf">Poster</a>
-            <button type="button" aria-expanded="false" aria-controls="note-questionnaire">Summary</button>
           </div>
         </div>
-        <p class="note" id="note-questionnaire" hidden>We explored how EEG recorded during a user experience could inform follow-up questions. Multiple language model agents worked together to generate a questionnaire tailored to that experience.</p>
       </article>
       <article class="paper" id="haptic">
         <h3 lang="en">EEG-Based Neural Signatures of Visuo-Haptic Integration in Virtual Reality</h3>
         <p class="authors" lang="en"><strong>Min Jae Lee</strong>, Joung Hoon Kim, Tack Woo, Seungjae Oh, Won Hee Lee</p>
         <div class="paper-meta">
           <div class="venue"><span lang="en">Frontiers in Human Neuroscience</span><span class="status">Under review</span></div>
-          <div class="actions">
-            <button type="button" aria-expanded="false" aria-controls="note-haptic">Summary</button>
-          </div>
         </div>
-        <p class="note" id="note-haptic" hidden>We examined EEG responses as participants played a real and a virtual gayageum, a traditional Korean string instrument. We focused on how the brain combines visual cues with tactile feedback.</p>
       </article>
     </section>
     <section id="experience">

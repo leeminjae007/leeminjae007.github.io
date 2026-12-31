@@ -26,17 +26,16 @@
 * { box-sizing:border-box }
 body, h1, h2, h3, p, dl, dd, ul { margin:0 }
 a { color:var(--blue); text-decoration:none; text-underline-offset:.21em; text-decoration-thickness:1px }
-a:hover, button:hover { text-decoration:underline }
-a:focus-visible, button:focus-visible { outline:3px solid #578ddc; outline-offset:4px; border-radius:3px }
+a:hover { text-decoration:underline }
+a:focus-visible { outline:3px solid #578ddc; outline-offset:4px; border-radius:3px }
 svg { flex:none; vertical-align:middle }
 strong { color:var(--ink); font-weight:640 }
-button { font:inherit; color:inherit; letter-spacing:inherit; padding:0; cursor:pointer; background:none; border:0; text-underline-offset:.21em }
 .skip { position:fixed; z-index:10; top:-120px; left:1rem; padding:.6rem 1rem; background:white }
 .skip:focus { top:.5rem }
 .wrap { width:min(950px,89%); margin-inline:auto }
 body { padding-top:calc(var(--bar) + 1px) }
 .masthead { position:fixed; inset:0 0 auto; z-index:5; background:rgb(255 255 255 / 96%); border-bottom:1px solid #e5e9ee; backdrop-filter:blur(14px) }
-.bar, .brand, .bar nav, #language, .profile-links, .profile-links a, .section-title, .actions, .actions a, .actions button, footer, footer a, .projects h3 a, .out { display:flex; align-items:center }
+.bar, .brand, .bar nav, #language, .profile-links, .profile-links a, .section-title, .actions, .actions a, footer, footer a, .projects h3 a, .out { display:flex; align-items:center }
 .bar { min-height:var(--bar); gap:32px; font-size:.9rem; font-weight:520 }
 .bar a { color:var(--text) }
 .bar a:hover { text-decoration:none; color:var(--blue) }
@@ -98,10 +97,7 @@ h3+p { margin-top:4px }
 .metric:hover { text-decoration:underline }
 .status::before { content:"·"; margin-inline:8px }
 .actions { margin-left:auto; gap:20px; flex-wrap:wrap; color:var(--blue); font-size:.874rem; font-weight:555 }
-.actions a, .actions button { gap:7px; min-height:31px }
-.actions button::after { content:""; width:6px; height:6px; margin:-3px 2px 0 0; border-right:1.5px solid; border-bottom:1.5px solid; transform:rotate(45deg) }
-.actions button[aria-expanded="true"]::after { transform:rotate(225deg); margin-top:3px }
-.note { max-width:82ch; font-size:.94rem; margin-top:9px; padding-left:14px; border-left:2px solid #b3c9e8; color:#3b5069; text-wrap:pretty }
+.actions a { min-height:31px }
 .projects { display:grid; grid-template-columns:repeat(2,1fr); gap:46px }
 .projects h3 a { gap:8px; width:fit-content }
 .skills { border-top:1px solid #e4e9ef; padding-top:20px; display:grid; grid-template-columns:185px 1fr; gap:7px 22px; margin-top:24px }
@@ -148,7 +144,7 @@ html:lang(ko) .rows { line-height:1.78 }
   .date { font-size:.795rem }
   .paper-meta { display:block; margin-top:5px }
   .actions { gap:22px; margin-top:3px }
-  .actions a, .actions button { min-height:36px }
+  .actions a { min-height:36px }
   .paper h3 { font-size:1.05rem }
   .projects { gap:25px }
 }
@@ -194,12 +190,9 @@ html:lang(ko) .rows { line-height:1.78 }
   .news .date { font-size:.74rem }
   .section-title h2 { font-size:1.66rem }
 }
-@media(prefers-reduced-motion:no-preference){
-  .actions button::after { transition:transform .17s }
-}
 @media print{
   body { padding:0 }
-  .masthead, .skip, footer, .out, .actions button, .note { display:none!important }
+  .masthead, .skip, footer, .out { display:none!important }
   .intro, section+section { margin:0; padding:12pt 0 }
   .wrap { width:100% }
   .paper, .rows li, .intro { break-inside:avoid }

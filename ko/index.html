@@ -18,9 +18,8 @@
   <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
   <link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../style.css?v=3">
-  <script src="../site.js" defer></script>
-  <noscript><style>.actions button{display:none}.note[hidden]{display:block}</style></noscript>
+  <link rel="stylesheet" href="../style.css?v=4">
+  <script src="../site.js?v=2" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Min Jae Lee","alternateName":["Minjae Lee","이민재"],"url":"https://leeminjae007.github.io/","image":"https://leeminjae007.github.io/assets/min-jae-lee.jpg","sameAs":["https://scholar.google.com/citations?user=YLG3oh4AAAAJ","https://github.com/leeminjae007","https://www.linkedin.com/in/min-jae-lee007/"],"affiliation":{"@type":"CollegeOrUniversity","name":"Kyung Hee University"},"knowsAbout":["EEG foundation models","Brain networks","Medical AI"]}
   </script>
@@ -64,9 +63,10 @@
     <section class="news" id="news">
       <div class="section-title"><h2>소식</h2></div>
       <ul class="rows">
-        <li><span class="date">2026.12</span><div>뇌파 파운데이션 모델 <a href="https://openreview.net/forum?id=1nCeO53bQq">DualBrain</a> 논문이 <strong>ICLR 2027</strong>에 채택되었습니다.</div></li>
-        <li><span class="date">2026.09</span><div>NYU Langone Health <a href="https://www.nyuolab.org/">Oermann Lab</a>에서 3개월간의 방문연구를 마쳤습니다.</div></li>
-        <li><span class="date">2026.04</span><div>가상현실에서의 <a href="https://doi.org/10.3389/fnhum.2026.1777965">뇌 네트워크 회복탄력성 연구</a>를 <em>Frontiers in Human Neuroscience</em>에 발표했습니다.</div></li>
+        <li><time class="date" datetime="2026-12">2026.12</time><div>뇌파 파운데이션 모델 <a href="https://openreview.net/forum?id=1nCeO53bQq">DualBrain</a> 논문이 <strong>ICLR 2027</strong>에 채택되었습니다.</div></li>
+        <li><time class="date" datetime="2026-07">2026.07</time><div>방문연구 경비를 전액 지원받아 뉴욕의 NYU Langone Health <a href="https://www.nyuolab.org/">Oermann Lab</a>에서 3개월간의 연구를 시작했습니다.</div></li>
+        <li><time class="date" datetime="2026-03-23">2026.03</time><div>가상현실에서 느낀 감정에 따라 <a href="https://doi.org/10.3389/fnhum.2026.1777965">뇌 네트워크의 회복탄력성</a>을 비교한 논문이 <em>Frontiers in Human Neuroscience</em>에 채택되었습니다.</div></li>
+        <li><time class="date" datetime="2025-10-08">2025.10</time><div>가상현실에서 <a href="https://doi.org/10.1038/s41598-025-23573-z">뇌파의 기능적 연결성을 활용해 감정을 분류</a>한 논문이 <em>Scientific Reports</em>에 채택되었습니다.</div></li>
       </ul>
     </section>
     <section id="publications">
@@ -80,10 +80,8 @@
           <div class="actions">
             <a href="https://openreview.net/forum?id=1nCeO53bQq">논문</a>
             <a href="https://github.com/leeminjae007/DualBrain">코드</a>
-            <button type="button" aria-expanded="false" aria-controls="note-dualbrain">연구 요약</button>
           </div>
         </div>
-        <p class="note" id="note-dualbrain" hidden>각 전극의 파형을 먼저 살피는 경로와 같은 시점의 전극 간 관계를 먼저 살피는 경로를 병렬로 구성했습니다. 입력에 따라 두 경로의 결합 비중을 조절합니다. 파라미터 633만 개의 인코더로 7개 과제, 11개 데이터셋에서 평균 균형 정확도 73.68%를 기록했습니다.</p>
       </article>
       <article class="paper" id="resilience">
         <h3 lang="en"><a href="https://doi.org/10.3389/fnhum.2026.1777965">Topological resilience of EEG-based functional networks during virtual reality-induced emotional states</a></h3>
@@ -92,10 +90,8 @@
           <div class="venue"><span><span lang="en">Frontiers in Human Neuroscience</span><span class="status">2026</span></span><a class="metric" href="https://www.frontiersin.org/about/impact" title="Frontiers in Human Neuroscience · 2025 Journal Impact Factor">IF 3.6 (2025)</a></div>
           <div class="actions">
             <a href="https://doi.org/10.3389/fnhum.2026.1777965">논문</a>
-            <button type="button" aria-expanded="false" aria-controls="note-resilience">연구 요약</button>
           </div>
         </div>
-        <p class="note" id="note-resilience" hidden>참가자가 가상현실 영상을 시청하는 동안 기록한 뇌파로 기능적 뇌 네트워크를 구성했습니다. 연결이 많은 핵심 노드를 차례로 제거하면서 긍정·부정·중립 정서에 따라 네트워크의 연결성이 얼마나 유지되는지 비교했습니다.</p>
       </article>
       <article class="paper" id="connectivity">
         <h3 lang="en"><a href="https://doi.org/10.1038/s41598-025-23573-z">Graph-theoretical analysis of EEG-based functional connectivity during emotional experience in virtual reality for emotion recognition</a></h3>
@@ -105,10 +101,8 @@
           <div class="actions">
             <a href="https://doi.org/10.1038/s41598-025-23573-z">논문</a>
             <a href="https://github.com/khu-aims/VR-EEG-code">코드</a>
-            <button type="button" aria-expanded="false" aria-controls="note-connectivity">연구 요약</button>
           </div>
         </div>
-        <p class="note" id="note-connectivity" hidden>가상현실에서 기록한 전극별 뇌파 신호가 함께 변하는 정도를 측정했습니다. 이 연결 관계를 그래프 지표로 표현해 긍정과 부정 정서를 구별할 수 있는지 살폈습니다.</p>
       </article>
       <article class="paper" id="questionnaire">
         <h3 lang="en"><a href="https://doi.org/10.1109/ICCE-Asia67487.2025.11263542">EEG-Informed Adaptive User Experience Questionnaire Generation with Multi-Agent Large Language Models</a></h3>
@@ -118,21 +112,15 @@
           <div class="actions">
             <a href="https://doi.org/10.1109/ICCE-Asia67487.2025.11263542">논문</a>
             <a href="https://github.com/dusdnKR/dusdnKR/blob/main/poster/%5BICCE-Asia%202025%5D%20EEG-Informed%20Adaptive%20User%20Experience%20Questionnaire%20Generation%20with%20Multi-Agent%20Large%20Language%20Models.pdf">포스터</a>
-            <button type="button" aria-expanded="false" aria-controls="note-questionnaire">연구 요약</button>
           </div>
         </div>
-        <p class="note" id="note-questionnaire" hidden>사용자가 콘텐츠를 경험하는 동안 측정한 뇌파를 바탕으로 후속 질문을 만드는 방법을 연구했습니다. 여러 언어 모델 에이전트가 함께 사용자의 경험에 맞는 설문 문항을 구성했습니다.</p>
       </article>
       <article class="paper" id="haptic">
         <h3 lang="en">EEG-Based Neural Signatures of Visuo-Haptic Integration in Virtual Reality</h3>
         <p class="authors" lang="en"><strong>Min Jae Lee</strong>, Joung Hoon Kim, Tack Woo, Seungjae Oh, Won Hee Lee</p>
         <div class="paper-meta">
           <div class="venue"><span lang="en">Frontiers in Human Neuroscience</span><span class="status">심사 중</span></div>
-          <div class="actions">
-            <button type="button" aria-expanded="false" aria-controls="note-haptic">연구 요약</button>
-          </div>
         </div>
-        <p class="note" id="note-haptic" hidden>실제 가야금과 가상현실 속 가야금을 연주할 때의 뇌파를 분석했습니다. 악기에서 보이는 움직임과 손끝으로 느끼는 촉각 정보를 뇌가 어떻게 통합하는지 연구했습니다.</p>
       </article>
     </section>
     <section id="experience">
