@@ -18,7 +18,7 @@
   <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
   <link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../style.css?v=2">
   <script src="../site.js" defer></script>
   <noscript><style>.actions button{display:none}.note[hidden]{display:block}</style></noscript>
   <script type="application/ld+json">
@@ -70,77 +70,69 @@
       </ul>
     </section>
     <section id="publications">
-      <div class="section-title"><h2>논문</h2><a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" class="out">Google Scholar<svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6.5 6H18v11.5"/></svg></a></div>
-      
+      <div class="section-title"><h2>논문</h2><a href="https://scholar.google.com/citations?user=YLG3oh4AAAAJ" class="out">Google Scholar</a></div>
+
       <article class="paper" id="dualbrain">
-        <img src="../assets/dualbrain.svg" width="400" height="240" loading="eager" alt="">
-        <div class="paper-info">
+        <h3 lang="en"><a href="https://openreview.net/forum?id=1nCeO53bQq">DualBrain: Modeling Bidirectional Spatiotemporal Dependencies in EEG Foundation Models</a></h3>
+        <p class="authors" lang="en"><strong>Minjae Lee</strong>, Hyeonsu Kim, Xujin Chris Liu, Eric Karl Oermann, Won Hee Lee</p>
+        <div class="paper-meta">
           <div class="venue"><span lang="en">ICLR 2027</span><span class="status">채택</span></div>
-          <h3 lang="en"><a href="https://openreview.net/forum?id=1nCeO53bQq">DualBrain: Modeling Bidirectional Spatiotemporal Dependencies in EEG Foundation Models</a></h3>
-          <p class="authors" lang="en"><strong>Minjae Lee</strong>, Hyeonsu Kim, Xujin Chris Liu, Eric Karl Oermann, Won Hee Lee</p>
           <div class="actions">
-            <a href="https://openreview.net/forum?id=1nCeO53bQq"><svg class="i-file" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H5a1 1 0 0 0-1 1v17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8.5Zm0 0v6h6M8 13h8m-8 4h6"/></svg>논문</a>
-            <a href="https://github.com/leeminjae007/DualBrain"><svg class="i-github" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M12 .8a11.4 11.4 0 0 0-3.6 22.2c.56.1.76-.24.76-.54v-2.12c-3.13.68-3.8-1.33-3.8-1.33-.52-1.3-1.26-1.65-1.26-1.65-1.04-.7.07-.69.07-.69 1.15.08 1.75 1.17 1.75 1.17 1.02 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.73-1.53-2.5-.28-5.13-1.26-5.13-5.6 0-1.24.44-2.26 1.16-3.05-.12-.28-.51-1.43.12-2.99 0 0 .95-.3 3.13 1.17 1.81-.5 3.81-.5 5.66 0 2.17-1.47 3.12-1.17 3.12-1.17.63 1.56.24 2.71.12 2.99.72.79 1.16 1.81 1.16 3.05 0 4.35-2.64 5.31-5.15 5.59.4.35.77 1.04.77 2.1v3.11c0 .3.2.65.78.54A11.4 11.4 0 0 0 12 .8Z"/></svg>코드</a>
-            <button type="button" aria-expanded="false" aria-controls="note-dualbrain">연구 요약<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <a href="https://openreview.net/forum?id=1nCeO53bQq">논문</a>
+            <a href="https://github.com/leeminjae007/DualBrain">코드</a>
+            <button type="button" aria-expanded="false" aria-controls="note-dualbrain">연구 요약</button>
           </div>
-          <p class="note" id="note-dualbrain" hidden>각 전극의 파형을 먼저 살피는 경로와 같은 시점의 전극 간 관계를 먼저 살피는 경로를 병렬로 구성했습니다. 입력에 따라 두 경로의 결합 비중을 조절합니다. 파라미터 633만 개의 인코더로 7개 과제, 11개 데이터셋에서 평균 균형 정확도 73.68%를 기록했습니다.</p>
         </div>
+        <p class="note" id="note-dualbrain" hidden>각 전극의 파형을 먼저 살피는 경로와 같은 시점의 전극 간 관계를 먼저 살피는 경로를 병렬로 구성했습니다. 입력에 따라 두 경로의 결합 비중을 조절합니다. 파라미터 633만 개의 인코더로 7개 과제, 11개 데이터셋에서 평균 균형 정확도 73.68%를 기록했습니다.</p>
       </article>
       <article class="paper" id="resilience">
-        <img src="../assets/resilience.svg" width="400" height="240" loading="lazy" alt="">
-        <div class="paper-info">
+        <h3 lang="en"><a href="https://doi.org/10.3389/fnhum.2026.1777965">Topological resilience of EEG-based functional networks during virtual reality-induced emotional states</a></h3>
+        <p class="authors" lang="en"><strong>Min Jae Lee</strong>, Gang Wang, Won Hee Lee</p>
+        <div class="paper-meta">
           <div class="venue"><span lang="en">Frontiers in Human Neuroscience</span><span class="status">2026</span></div>
-          <h3 lang="en"><a href="https://doi.org/10.3389/fnhum.2026.1777965">Topological resilience of EEG-based functional networks during virtual reality-induced emotional states</a></h3>
-          <p class="authors" lang="en"><strong>Min Jae Lee</strong>, Gang Wang, Won Hee Lee</p>
           <div class="actions">
-            <a href="https://doi.org/10.3389/fnhum.2026.1777965"><svg class="i-file" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H5a1 1 0 0 0-1 1v17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8.5Zm0 0v6h6M8 13h8m-8 4h6"/></svg>논문</a>
-            
-            <button type="button" aria-expanded="false" aria-controls="note-resilience">연구 요약<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <a href="https://doi.org/10.3389/fnhum.2026.1777965">논문</a>
+            <button type="button" aria-expanded="false" aria-controls="note-resilience">연구 요약</button>
           </div>
-          <p class="note" id="note-resilience" hidden>참가자가 가상현실 영상을 시청하는 동안 기록한 뇌파로 기능적 뇌 네트워크를 구성했습니다. 연결이 많은 핵심 노드를 차례로 제거하면서 긍정·부정·중립 정서에 따라 네트워크의 연결성이 얼마나 유지되는지 비교했습니다.</p>
         </div>
+        <p class="note" id="note-resilience" hidden>참가자가 가상현실 영상을 시청하는 동안 기록한 뇌파로 기능적 뇌 네트워크를 구성했습니다. 연결이 많은 핵심 노드를 차례로 제거하면서 긍정·부정·중립 정서에 따라 네트워크의 연결성이 얼마나 유지되는지 비교했습니다.</p>
       </article>
       <article class="paper" id="connectivity">
-        <img src="../assets/connectivity.svg" width="400" height="240" loading="lazy" alt="">
-        <div class="paper-info">
+        <h3 lang="en"><a href="https://doi.org/10.1038/s41598-025-23573-z">Graph-theoretical analysis of EEG-based functional connectivity during emotional experience in virtual reality for emotion recognition</a></h3>
+        <p class="authors" lang="en">Hye Jeong Jo, <strong>Min Jae Lee</strong>, Won Hee Lee</p>
+        <div class="paper-meta">
           <div class="venue"><span lang="en">Scientific Reports</span><span class="status">2025</span></div>
-          <h3 lang="en"><a href="https://doi.org/10.1038/s41598-025-23573-z">Graph-theoretical analysis of EEG-based functional connectivity during emotional experience in virtual reality for emotion recognition</a></h3>
-          <p class="authors" lang="en">Hye Jeong Jo, <strong>Min Jae Lee</strong>, Won Hee Lee</p>
           <div class="actions">
-            <a href="https://doi.org/10.1038/s41598-025-23573-z"><svg class="i-file" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H5a1 1 0 0 0-1 1v17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8.5Zm0 0v6h6M8 13h8m-8 4h6"/></svg>논문</a>
-            <a href="https://github.com/khu-aims/VR-EEG-code"><svg class="i-github" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M12 .8a11.4 11.4 0 0 0-3.6 22.2c.56.1.76-.24.76-.54v-2.12c-3.13.68-3.8-1.33-3.8-1.33-.52-1.3-1.26-1.65-1.26-1.65-1.04-.7.07-.69.07-.69 1.15.08 1.75 1.17 1.75 1.17 1.02 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.73-1.53-2.5-.28-5.13-1.26-5.13-5.6 0-1.24.44-2.26 1.16-3.05-.12-.28-.51-1.43.12-2.99 0 0 .95-.3 3.13 1.17 1.81-.5 3.81-.5 5.66 0 2.17-1.47 3.12-1.17 3.12-1.17.63 1.56.24 2.71.12 2.99.72.79 1.16 1.81 1.16 3.05 0 4.35-2.64 5.31-5.15 5.59.4.35.77 1.04.77 2.1v3.11c0 .3.2.65.78.54A11.4 11.4 0 0 0 12 .8Z"/></svg>코드</a>
-            <button type="button" aria-expanded="false" aria-controls="note-connectivity">연구 요약<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <a href="https://doi.org/10.1038/s41598-025-23573-z">논문</a>
+            <a href="https://github.com/khu-aims/VR-EEG-code">코드</a>
+            <button type="button" aria-expanded="false" aria-controls="note-connectivity">연구 요약</button>
           </div>
-          <p class="note" id="note-connectivity" hidden>가상현실에서 기록한 전극별 뇌파 신호가 함께 변하는 정도를 측정했습니다. 이 연결 관계를 그래프 지표로 표현해 긍정과 부정 정서를 구별할 수 있는지 살폈습니다.</p>
         </div>
+        <p class="note" id="note-connectivity" hidden>가상현실에서 기록한 전극별 뇌파 신호가 함께 변하는 정도를 측정했습니다. 이 연결 관계를 그래프 지표로 표현해 긍정과 부정 정서를 구별할 수 있는지 살폈습니다.</p>
       </article>
       <article class="paper" id="questionnaire">
-        <img src="../assets/questionnaire.svg" width="400" height="240" loading="lazy" alt="">
-        <div class="paper-info">
+        <h3 lang="en"><a href="https://doi.org/10.1109/ICCE-Asia67487.2025.11263542">EEG-Informed Adaptive User Experience Questionnaire Generation with Multi-Agent Large Language Models</a></h3>
+        <p class="authors" lang="en">Yeonwoo Kim, <strong>Min Jae Lee</strong>, Won Hee Lee</p>
+        <div class="paper-meta">
           <div class="venue"><span lang="en">IEEE ICCE-Asia</span><span class="status">2025</span></div>
-          <h3 lang="en"><a href="https://doi.org/10.1109/ICCE-Asia67487.2025.11263542">EEG-Informed Adaptive User Experience Questionnaire Generation with Multi-Agent Large Language Models</a></h3>
-          <p class="authors" lang="en">Yeonwoo Kim, <strong>Min Jae Lee</strong>, Won Hee Lee</p>
           <div class="actions">
-            <a href="https://doi.org/10.1109/ICCE-Asia67487.2025.11263542"><svg class="i-file" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H5a1 1 0 0 0-1 1v17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8.5Zm0 0v6h6M8 13h8m-8 4h6"/></svg>논문</a>
-            <a href="https://github.com/dusdnKR/dusdnKR/blob/main/poster/%5BICCE-Asia%202025%5D%20EEG-Informed%20Adaptive%20User%20Experience%20Questionnaire%20Generation%20with%20Multi-Agent%20Large%20Language%20Models.pdf"><svg class="i-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6.5 6H18v11.5"/></svg>포스터</a>
-            <button type="button" aria-expanded="false" aria-controls="note-questionnaire">연구 요약<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <a href="https://doi.org/10.1109/ICCE-Asia67487.2025.11263542">논문</a>
+            <a href="https://github.com/dusdnKR/dusdnKR/blob/main/poster/%5BICCE-Asia%202025%5D%20EEG-Informed%20Adaptive%20User%20Experience%20Questionnaire%20Generation%20with%20Multi-Agent%20Large%20Language%20Models.pdf">포스터</a>
+            <button type="button" aria-expanded="false" aria-controls="note-questionnaire">연구 요약</button>
           </div>
-          <p class="note" id="note-questionnaire" hidden>사용자가 콘텐츠를 경험하는 동안 측정한 뇌파를 바탕으로 후속 질문을 만드는 방법을 연구했습니다. 여러 언어 모델 에이전트가 함께 사용자의 경험에 맞는 설문 문항을 구성했습니다.</p>
         </div>
+        <p class="note" id="note-questionnaire" hidden>사용자가 콘텐츠를 경험하는 동안 측정한 뇌파를 바탕으로 후속 질문을 만드는 방법을 연구했습니다. 여러 언어 모델 에이전트가 함께 사용자의 경험에 맞는 설문 문항을 구성했습니다.</p>
       </article>
       <article class="paper" id="haptic">
-        <img src="../assets/haptic.svg" width="400" height="240" loading="lazy" alt="">
-        <div class="paper-info">
+        <h3 lang="en">EEG-Based Neural Signatures of Visuo-Haptic Integration in Virtual Reality</h3>
+        <p class="authors" lang="en"><strong>Min Jae Lee</strong>, Joung Hoon Kim, Tack Woo, Seungjae Oh, Won Hee Lee</p>
+        <div class="paper-meta">
           <div class="venue"><span lang="en">Frontiers in Human Neuroscience</span><span class="status">심사 중</span></div>
-          <h3 lang="en">EEG-Based Neural Signatures of Visuo-Haptic Integration in Virtual Reality</h3>
-          <p class="authors" lang="en"><strong>Min Jae Lee</strong>, Joung Hoon Kim, Tack Woo, Seungjae Oh, Won Hee Lee</p>
           <div class="actions">
-            
-            
-            <button type="button" aria-expanded="false" aria-controls="note-haptic">연구 요약<svg class="i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <button type="button" aria-expanded="false" aria-controls="note-haptic">연구 요약</button>
           </div>
-          <p class="note" id="note-haptic" hidden>실제 가야금과 가상현실 속 가야금을 연주할 때의 뇌파를 분석했습니다. 악기에서 보이는 움직임과 손끝으로 느끼는 촉각 정보를 뇌가 어떻게 통합하는지 연구했습니다.</p>
         </div>
+        <p class="note" id="note-haptic" hidden>실제 가야금과 가상현실 속 가야금을 연주할 때의 뇌파를 분석했습니다. 악기에서 보이는 움직임과 손끝으로 느끼는 촉각 정보를 뇌가 어떻게 통합하는지 연구했습니다.</p>
       </article>
     </section>
     <section id="experience">

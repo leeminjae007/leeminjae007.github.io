@@ -83,23 +83,23 @@ h3 { font-size:1.09rem; font-weight:650; line-height:1.4; color:var(--ink); lett
 h3+p { margin-top:4px }
 .detail, .projects p, .skills { font-size:.925rem; color:#505f71; margin-top:6px; text-wrap:pretty }
 #publications .section-title { margin-bottom:0 }
-.paper { display:grid; grid-template-columns:clamp(180px,22%,220px) 1fr; gap:33px; padding:26px 0 23px }
+.paper { padding:21px 0 16px }
 .paper+.paper { border-top:1px solid #e4e9ef }
 .paper:last-child { padding-bottom:0 }
-.paper img { display:block; width:100%; height:auto; margin-top:5px; border-radius:9px }
-.venue { display:flex; flex-wrap:wrap; gap:0 10px; align-items:baseline; font-size:.844rem; color:var(--blue); font-weight:645; line-height:1.45; letter-spacing:-.004em }
-.status { color:var(--muted); font-weight:500 }
-.status::before { content:"·"; font-weight:600; margin-right:10px }
-.paper h3 { margin-top:6px; font-size:1.14rem; font-weight:640; line-height:1.4; text-wrap:pretty }
+.paper h3 { font-size:1.135rem; font-weight:640; line-height:1.42; text-wrap:pretty }
 .paper h3 a { color:inherit }
 .paper h3 a:hover { color:var(--blue) }
-.authors { font-size:.915rem; margin-top:7px; color:#556376; line-height:1.55 }
+.authors { font-size:.925rem; margin-top:5px; color:#505f72; line-height:1.55; text-wrap:pretty }
 .authors strong { white-space:nowrap }
-.actions { gap:22px; margin-top:8px; flex-wrap:wrap; color:var(--blue); font-size:.86rem; font-weight:555 }
-.actions a, .actions button { gap:5px; min-height:30px }
-.actions svg { width:16px; height:16px }
-.actions button[aria-expanded="true"] svg { transform:rotate(180deg) }
-.note { font-size:.92rem; margin-top:9px; padding-left:14px; border-left:2px solid #b3c9e8; color:#3b5069 }
+.paper-meta { display:flex; align-items:baseline; flex-wrap:wrap; gap:2px 20px; margin-top:3px }
+.venue { color:#455b73; font-size:.888rem; font-weight:540; line-height:1.55 }
+.status { color:var(--muted); font-weight:430; white-space:nowrap }
+.status::before { content:"·"; margin-inline:8px }
+.actions { margin-left:auto; gap:20px; flex-wrap:wrap; color:var(--blue); font-size:.874rem; font-weight:555 }
+.actions a, .actions button { gap:7px; min-height:31px }
+.actions button::after { content:""; width:6px; height:6px; margin:-3px 2px 0 0; border-right:1.5px solid; border-bottom:1.5px solid; transform:rotate(45deg) }
+.actions button[aria-expanded="true"]::after { transform:rotate(225deg); margin-top:3px }
+.note { max-width:82ch; font-size:.94rem; margin-top:9px; padding-left:14px; border-left:2px solid #b3c9e8; color:#3b5069; text-wrap:pretty }
 .projects { display:grid; grid-template-columns:repeat(2,1fr); gap:46px }
 .projects h3 a { gap:8px; width:fit-content }
 .skills { border-top:1px solid #e4e9ef; padding-top:20px; display:grid; grid-template-columns:185px 1fr; gap:7px 22px; margin-top:24px }
@@ -121,7 +121,6 @@ html:lang(ko) .rows { line-height:1.78 }
   .bar, .bar nav { gap:21px }
   .intro { grid-template-columns:166px 1fr; padding-top:50px; column-gap:35px }
   .profile-links { gap:4px 19px }
-  .paper { gap:24px }
 }
 @media(max-width:730px){
   :root { --bar:95px }
@@ -145,7 +144,9 @@ html:lang(ko) .rows { line-height:1.78 }
   .rows li, .skills { grid-template-columns:153px 1fr; column-gap:17px }
   .news li { grid-template-columns:81px 1fr; column-gap:10px }
   .date { font-size:.795rem }
-  .paper { grid-template-columns:134px 1fr; gap:19px }
+  .paper-meta { display:block; margin-top:5px }
+  .actions { gap:22px; margin-top:3px }
+  .actions a, .actions button { min-height:36px }
   .paper h3 { font-size:1.05rem }
   .projects { gap:25px }
 }
@@ -168,17 +169,13 @@ html:lang(ko) .rows { line-height:1.78 }
   .news li+li { margin-top:12px }
   .section-title { gap:12px }
   .out { font-size:.8rem; gap:2px }
-  .paper { display:block; position:relative; padding:22px 0 17px }
-  .paper img { position:absolute; width:86px; top:22px; right:0; margin:0; border-radius:6px }
-  .paper h3 { margin-top:10px; font-size:1.065rem }
-  .paper .venue { min-height:51.6px; display:flex; flex-direction:column; justify-content:center; font-size:.82rem; margin-right:98px }
-  .status::before { display:none }
+  .paper { padding:19px 0 13px }
+  .paper h3 { font-size:1.065rem }
+  .venue { font-size:.84rem }
   .authors { font-size:.875rem }
   .projects { grid-template-columns:1fr }
   .skills dt:not(:first-child) { margin-top:11px }
   .skills dd { margin-top:2px }
-  .actions a, .actions button { min-height:36px }
-  .actions { margin-top:5px }
 }
 @media(max-width:409px){
   .profile-links { display:grid; grid-template-columns:1fr 1fr; gap:0 10px }
@@ -194,7 +191,7 @@ html:lang(ko) .rows { line-height:1.78 }
   .section-title h2 { font-size:1.66rem }
 }
 @media(prefers-reduced-motion:no-preference){
-  .actions svg { transition:transform .17s }
+  .actions button::after { transition:transform .17s }
 }
 @media print{
   body { padding:0 }
