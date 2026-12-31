@@ -1,6 +1,6 @@
 # Min Jae Lee · 이민재
 
-[English](https://leeminjae007.github.io/) · [한국어](https://leeminjae007.github.io/ko/) · [Academic CV](https://leeminjae007.github.io/assets/Min-Jae-Lee-CV.pdf)
+[English](https://leeminjae007.github.io/) · [한국어](https://leeminjae007.github.io/ko/) · [Academic CV](https://leeminjae007.github.io/assets/Min-Jae-Lee-CV.pdf?v=43145d7)
 
 My academic homepage covers EEG foundation models and brain network analysis at Kyung Hee University.
 
