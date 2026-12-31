@@ -94,6 +94,8 @@ h3+p { margin-top:4px }
 .paper-meta { display:flex; align-items:baseline; flex-wrap:wrap; gap:2px 20px; margin-top:3px }
 .venue { color:#455b73; font-size:.888rem; font-weight:540; line-height:1.55 }
 .status { color:var(--muted); font-weight:430; white-space:nowrap }
+.metric { display:inline-block; margin-left:12px; color:var(--blue); font-size:.855rem; font-weight:545; white-space:nowrap }
+.metric:hover { text-decoration:underline }
 .status::before { content:"·"; margin-inline:8px }
 .actions { margin-left:auto; gap:20px; flex-wrap:wrap; color:var(--blue); font-size:.874rem; font-weight:555 }
 .actions a, .actions button { gap:7px; min-height:31px }
@@ -172,6 +174,8 @@ html:lang(ko) .rows { line-height:1.78 }
   .paper { padding:19px 0 13px }
   .paper h3 { font-size:1.065rem }
   .venue { font-size:.84rem }
+  .venue:has(.metric) { display:flex; flex-wrap:wrap; align-items:baseline; gap:3px 15px }
+  .metric { margin-left:0; font-size:.825rem }
   .authors { font-size:.875rem }
   .projects { grid-template-columns:1fr }
   .skills dt:not(:first-child) { margin-top:11px }
