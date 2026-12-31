@@ -4,6 +4,8 @@
 
 My academic homepage covers EEG foundation models and brain network analysis at Kyung Hee University.
 
+VR research code · [VR Resilience](https://github.com/leeminjae007/vr-resilience) · [VR Gayageum EEG](https://github.com/leeminjae007/vr-gayageum-eeg)
+
 ## Updating the site
 
 - Edit `index.html` and `ko/index.html` together. Keep the section and paper IDs the same in both languages so readers can switch languages without losing their place.
